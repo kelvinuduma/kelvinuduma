@@ -30,7 +30,7 @@ As IT Lead & Technical Executive Assistant (and ISPS Company Security Officer), 
 | Project | Description | Status |
 | :--- | :--- | :--- |
 | **[ism-cyber-crosswalk](https://github.com/kelvinuduma/ism-cyber-crosswalk)** | **[Live Tool »](https://kelvinuduma.github.io/ism-cyber-crosswalk/)** — Interactive crosswalk mapping 21 NIST CSF 2.0 subcategories to the ISM Code, IMO MSC.428(98), MSC-FAL.1/Circ.3/Rev.3, and BIMCO Guidelines (5th Ed). Flags operational gaps rather than smoothing them over. | `v0.2.0` (Public) |
-| **[microsoft-graph-mcp](https://github.com/kelvinuduma/microsoft-graph-mcp)** | 30-tool hardened TypeScript Model Context Protocol (MCP) server for Microsoft Graph (Outlook, Calendar, OneDrive, Teams, SharePoint) with MSAL device-code auth and encrypted token caching. | `Public` |
+| **[microsoft-graph-mcp](https://github.com/kelvinuduma/microsoft-graph-mcp)** | 31-tool hardened TypeScript Model Context Protocol (MCP) server for Microsoft Graph (Outlook, Calendar, OneDrive, Teams, SharePoint) with MSAL device-code auth and encrypted token caching. | `Public` |
 | **[kelvinuduma.github.io](https://github.com/kelvinuduma/kelvinuduma.github.io)** | Personal portfolio and maritime cybersecurity reference hub. Built with clean semantic web standards. | `Live` |
 
 ---
