@@ -30,7 +30,7 @@ As IT Lead & Technical Executive Assistant (and ISPS Company Security Officer), 
 | Project | Description | Status |
 | :--- | :--- | :--- |
 | **[ism-cyber-crosswalk](https://github.com/kelvinuduma/ism-cyber-crosswalk)** | **[Live Tool »](https://kelvinuduma.github.io/ism-cyber-crosswalk/)** — Interactive crosswalk mapping 21 NIST CSF 2.0 subcategories to the ISM Code, IMO MSC.428(98), MSC-FAL.1/Circ.3/Rev.3, and BIMCO Guidelines (5th Ed). Flags operational gaps rather than smoothing them over. | `v0.2.0` (Public) |
-| **[microsoft-graph-mcp](https://github.com/kelvinuduma/microsoft-graph-mcp)** | 20-tool TypeScript Model Context Protocol (MCP) server for Microsoft Graph (Outlook, Calendar, OneDrive, Teams, SharePoint) with MSAL device-code auth and encrypted token caching. | `Public` |
+| **[microsoft-graph-mcp](https://github.com/kelvinuduma/microsoft-graph-mcp)** | 30-tool hardened TypeScript Model Context Protocol (MCP) server for Microsoft Graph (Outlook, Calendar, OneDrive, Teams, SharePoint) with MSAL device-code auth and encrypted token caching. | `Public` |
 | **[kelvinuduma.github.io](https://github.com/kelvinuduma/kelvinuduma.github.io)** | Personal portfolio and maritime cybersecurity reference hub. Built with clean semantic web standards. | `Live` |
 
 ---
@@ -55,7 +55,7 @@ Lead author on peer-reviewed plant breeding and genetics research from MSc studi
 | :--- | :--- |
 | **Certified in Cybersecurity (CC)** | ISC² |
 | **Company Security Officer (ISPS)** | Charkin Maritime Academy |
-| **MSc Plant Breeding & Genetics** | MOUAU — Thesis defended Oct 2026 |
+| **MSc Plant Breeding & Genetics** | MOUAU — Thesis defended Oct 2026, submitted Dec 2026 |
 | **Vector Institute Scholar** | ML for Black & Indigenous Students |
 | **WEF Global Shaper (Alumnus)** | World Economic Forum (Port Harcourt Hub) |
 | **Climate Reality Leader** | The Climate Reality Project |
@@ -76,7 +76,7 @@ Lead author on peer-reviewed plant breeding and genetics research from MSc studi
 
 - Hardening the [ISM ↔ NIST CSF crosswalk](https://github.com/kelvinuduma/ism-cyber-crosswalk) with schema validation, CI checks, and per-row source provenance
 - Designing gap-scoring and self-assessment modules for the crosswalk dataset
-- Enhancing operational MCP tooling for constrained and offshore IT environments
+- Hardening the Microsoft Graph MCP server (policy guardrails, dependency security) for constrained and offshore IT environments
 
 ---
 
